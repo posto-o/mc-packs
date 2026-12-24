@@ -1,8 +1,10 @@
 # Jolly recipes · Java 26.3
 
-The current release uses Fabric API and [Jolly Items rc.19](Jolly-Items-26.3.jar) on the dedicated server. Players can use vanilla clients. Put the JAR in the server’s `mods` folder.
+## Production texture and rarity update
 
-Replace the old combined Jolly datapack and the separate Jolly recipe command pack with [Disc Crafting](Jolly-Disc-Crafting-26.3.zip) and [Disc Lengths](Jolly-Disc-Lengths-26.3.zip) in the world’s `datapacks` folder. Leave both ZIPs intact. The mod handles dice rolls and provides `/function jolly:give_recipes`.
+Keep Fabric API and the existing Jolly recipe command pack. Replace only the old combined Jolly datapack with [Jolly Datapack Rarities](Jolly-Datapack-Rarities-26.3.zip). Keep just one combined datapack enabled. This version retains the existing recipe unlocks, disc timings and dice functions.
+
+Skip the Jolly Items JAR and the two split datapacks. Those belong to the separate preview with extra items.
 
 Set the server resource pack URL to the raw download of [Jolly Resources](Jolly-Resources-26.3.zip) and update the SHA-1 at the same time. Restart the server after installing the full set.
 
@@ -12,7 +14,7 @@ Dice now use the red and purple texture. The Core of Desire uses the blue textur
 
 ## Compressed materials
 
-Fill all nine slots with the same type of **block** to get one compressed item. Craft it by itself to recover the nine blocks. Pick up the material or its block to discover the compression recipe.
+Fill all nine slots with the same type of **block** to get one compressed item. Craft it by itself to recover the nine blocks. Pick up a block to discover the compression recipe.
 
 | Input | Output |
 | --- | --- |
@@ -23,7 +25,7 @@ Fill all nine slots with the same type of **block** to get one compressed item. 
 
 ## Dice and Core of Desire
 
-Pick up TNT or obsidian to discover this recipe. Leave the corners empty.
+Pick up TNT to discover this recipe. Leave the corners empty.
 
 | Left | Middle | Right |
 | --- | --- | --- |
@@ -35,7 +37,7 @@ Right-click with Dice in either hand. Each use consumes one die and announces yo
 
 ## Cruxmotion
 
-Pick up any of the nine ingredients to discover this recipe. Each craft makes one Cruxmotion.
+Pick up a wither rose to discover this recipe. Each craft makes one Cruxmotion.
 
 | Left | Middle | Right |
 | --- | --- | --- |
@@ -45,7 +47,7 @@ Pick up any of the nine ingredients to discover this recipe. Each craft makes on
 
 ## Music Disc 5
 
-This recipe unlocks immediately. You need four Cruxmotions, one of each compressed material and one Core. This replaces the old compass recipe and the nine-fragment recipe.
+Pick up a Core of Desire to unlock the recipe. You need four Cruxmotions, one of each compressed material and one Core. This replaces the old compass recipe and the nine-fragment recipe.
 
 | Left | Middle | Right |
 | --- | --- | --- |
