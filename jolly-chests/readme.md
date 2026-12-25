@@ -1,1 +1,0 @@
-https://modrinth.com/resourcepack/christmas-chests-all-year
